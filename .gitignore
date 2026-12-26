@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# YOLO training artifacts (weights, batches, caches)
+runs/
+*.cache
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Local secrets / temp
+.env
+*.log
+# Large datasets / archives (source archive is delivered separately, see docs/report)
+dataset/images/
+dataset_synth/images/
+docs/report/eggscan_source.zip
+docs/report/*.pdf

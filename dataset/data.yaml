@@ -1,0 +1,7 @@
+path: D:/My_Projects_Python/eggscan/dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: egg
+  1: empty_cell
